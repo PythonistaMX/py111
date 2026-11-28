@@ -1,6 +1,6 @@
 # Programación Orientada a Objetos con Python (Py111)
 
-[Python](https://www.python.org/) [Codespaces](https://github.com/features/codespaces) [License](LICENSE)
+[Python](https://www.python.org/) [Codespaces](https://github.com/features/codespaces) [![Código: MIT](https://img.shields.io/badge/C%C3%B3digo-MIT-yellow.svg)](LICENSE) [![Contenido: CC BY 4.0](https://img.shields.io/badge/Contenido-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/deed.es)
 
 > Estado: ✅ Curso Activo | Nivel: Intermedio
 
@@ -132,16 +132,7 @@ Si prefieres trabajar en tu máquina:
 
 Este material es desarrollado y mantenido por José Luis Chiquete Valdivieso.
 
-Este proyecto está bajo la licencia **Creative Commons Atribución 4.0 Internacional (CC-BY 4.0)**.
+El repositorio usa una licencia dual:
 
-Eres libre de:
-
-*   ✅ Compartir el material en cualquier medio o formato
-*   ✅ Adaptar, remezclar y crear contenido derivado
-*   ✅ Usar con fines comerciales
-
-Con la condición de:
-
-*   📌 **Atribución**: Debes dar crédito apropiado, proporcionar un enlace a la licencia e indicar si se han realizado cambios.
-
-Véase el archivo [LICENSE](LICENSE) para los términos completos.
+*   **Contenido** (textos, explicaciones, enunciados, imágenes y demás material de los cuadernos): [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es). Es la licencia que indica el pie de cada cuaderno. Puedes compartir y adaptar el contenido, incluso con fines comerciales, dando el crédito apropiado, enlazando la licencia e indicando si hiciste cambios.
+*   **Código** (archivos de código fuente, scripts y celdas de código de ejemplo): licencia **MIT**. Véase el archivo [LICENSE](LICENSE) para los términos completos.
