@@ -1,8 +1,8 @@
 ---
-# Ejecuta los cuadernos con nbclient. Las celdas con error didáctico
-# llevan la etiqueta raises-exception; las que no deban ejecutarse,
-# skip-execution. La carpeta soluciones/ se incluye cuando exista.
-# Un job aparte recorre el historial con gitleaks.
+# Ejecuta los cuadernos y las soluciones con nbclient. Las celdas con
+# error didáctico llevan raises-exception; las que no deban ejecutarse,
+# skip-execution. Los enunciados de ejercicios/ solo se validan en
+# estructura y sintaxis. Un job aparte recorre el historial con gitleaks.
 
 name: Notebooks Smoke Test
 
@@ -43,7 +43,10 @@ jobs:
       - name: Comprobar el enlace del logo de portada
         run: python .github/scripts/validar_pythonista.py
 
-      - name: Ejecutar cuadernos
+      - name: Validar enunciados de ejercicios
+        run: python .github/scripts/validar_ejercicios.py
+
+      - name: Ejecutar cuadernos y soluciones
         run: python .github/scripts/ejecutar_cuadernos.py
 
   gitleaks:
