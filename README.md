@@ -60,6 +60,39 @@ El contenido está dividido en cuadernos (notebooks) progresivos:
 *   `20` - [Dataclasses](20_dataclasses.ipynb)
 *   `21` - [Patrones de diseño](21_patrones_de_diseno.ipynb)
 
+## ✍️ Ejercicios y soluciones
+
+Cada cuaderno tiene una hoja de ejercicios graduados (de nivel básico a avanzado) con su hoja de soluciones:
+
+*   La carpeta `ejercicios/` contiene los enunciados, con una celda vacía para escribir la solución.
+*   La carpeta `soluciones/` contiene los mismos enunciados, con la solución comentada y la salida esperada.
+
+Los nombres siguen el patrón `NN_<tema>_ejercicios.ipynb` y `NN_<tema>_soluciones.ipynb`, donde `NN` es el número del cuaderno.
+
+| Cuaderno | Tema | Ejercicios | Soluciones |
+| :---: | :--- | :--- | :--- |
+| `01` | Clases, objetos e instancias | [Ejercicios](ejercicios/01_clases_objetos_instancias_ejercicios.ipynb) | [Soluciones](soluciones/01_clases_objetos_instancias_soluciones.ipynb) |
+| `02` | Type Hints | [Ejercicios](ejercicios/02_type_hints_ejercicios.ipynb) | [Soluciones](soluciones/02_type_hints_soluciones.ipynb) |
+| `03` | Atributos | [Ejercicios](ejercicios/03_atributos_ejercicios.ipynb) | [Soluciones](soluciones/03_atributos_soluciones.ipynb) |
+| `04` | Métodos | [Ejercicios](ejercicios/04_metodos_ejercicios.ipynb) | [Soluciones](soluciones/04_metodos_soluciones.ipynb) |
+| `05` | Atributos y métodos especiales | [Ejercicios](ejercicios/05_atributos_y_metodos_especiales_ejercicios.ipynb) | [Soluciones](soluciones/05_atributos_y_metodos_especiales_soluciones.ipynb) |
+| `06` | Interfaces, implementaciones y encapsulamiento | [Ejercicios](ejercicios/06_interfaces_implementaciones_y_encapsulamiento_ejercicios.ipynb) | [Soluciones](soluciones/06_interfaces_implementaciones_y_encapsulamiento_soluciones.ipynb) |
+| `07` | Propiedades | [Ejercicios](ejercicios/07_propiedades_ejercicios.ipynb) | [Soluciones](soluciones/07_propiedades_soluciones.ipynb) |
+| `08` | Representación e igualdad de objetos | [Ejercicios](ejercicios/08_representacion_e_igualdad_de_objetos_ejercicios.ipynb) | [Soluciones](soluciones/08_representacion_e_igualdad_de_objetos_soluciones.ipynb) |
+| `09` | El atributo especial `__slots__` | [Ejercicios](ejercicios/09_slots_ejercicios.ipynb) | [Soluciones](soluciones/09_slots_soluciones.ipynb) |
+| `10` | Métodos de clase y estáticos | [Ejercicios](ejercicios/10_metodos_de_clase_y_estaticos_ejercicios.ipynb) | [Soluciones](soluciones/10_metodos_de_clase_y_estaticos_soluciones.ipynb) |
+| `11` | Herencia | [Ejercicios](ejercicios/11_herencia_ejercicios.ipynb) | [Soluciones](soluciones/11_herencia_soluciones.ipynb) |
+| `12` | Polimorfismo | [Ejercicios](ejercicios/12_polimorfismo_ejercicios.ipynb) | [Soluciones](soluciones/12_polimorfismo_soluciones.ipynb) |
+| `13` | Mixins | [Ejercicios](ejercicios/13_mixins_ejercicios.ipynb) | [Soluciones](soluciones/13_mixins_soluciones.ipynb) |
+| `14` | Composición frente a herencia | [Ejercicios](ejercicios/14_composicion_frente_a_herencia_ejercicios.ipynb) | [Soluciones](soluciones/14_composicion_frente_a_herencia_soluciones.ipynb) |
+| `15` | Clases abstractas y Duck Typing | [Ejercicios](ejercicios/15_clases_abstractas_y_duck_typing_ejercicios.ipynb) | [Soluciones](soluciones/15_clases_abstractas_y_duck_typing_soluciones.ipynb) |
+| `16` | Protocolos | [Ejercicios](ejercicios/16_protocolos_ejercicios.ipynb) | [Soluciones](soluciones/16_protocolos_soluciones.ipynb) |
+| `17` | Enumeraciones | [Ejercicios](ejercicios/17_enumeraciones_ejercicios.ipynb) | [Soluciones](soluciones/17_enumeraciones_soluciones.ipynb) |
+| `18` | Excepciones personalizadas | [Ejercicios](ejercicios/18_excepciones_personalizadas_ejercicios.ipynb) | [Soluciones](soluciones/18_excepciones_personalizadas_soluciones.ipynb) |
+| `19` | Persistencia de objetos | [Ejercicios](ejercicios/19_persistencia_de_objetos_ejercicios.ipynb) | [Soluciones](soluciones/19_persistencia_de_objetos_soluciones.ipynb) |
+| `20` | Dataclasses | [Ejercicios](ejercicios/20_dataclasses_ejercicios.ipynb) | [Soluciones](soluciones/20_dataclasses_soluciones.ipynb) |
+| `21` | Patrones de diseño | [Ejercicios](ejercicios/21_patrones_de_diseno_ejercicios.ipynb) | [Soluciones](soluciones/21_patrones_de_diseno_soluciones.ipynb) |
+
 ## 🛠️ Instalación y Uso
 
 ¡Olvídate de configurar entornos locales complejos! Este repositorio está configurado para **GitHub Codespaces** y para [contenedores de desarrollo](https://containers.dev/) de *Visual Studio Code*. No se usa una máquina virtual.
