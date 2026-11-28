@@ -4,7 +4,7 @@
 
 > Estado: ✅ Curso Activo | Nivel: Intermedio
 
-Este repositorio contiene el material oficial del curso **Py111**, enfocado exclusivamente en el paradigma de Programación Orientada a Objetos (POO) con Python 3. Es la continuación directa del curso introductorio [Py101](https://github.com/PythonistaMX/py101).
+Este repositorio contiene el material oficial del curso **Py111**, enfocado exclusivamente en el paradigma de Programación Orientada a Objetos (POO) con Python 3.12. Es la continuación directa del curso introductorio [Py101](https://github.com/PythonistaMX/py101).
 
 ## 🗺️ Ruta de Aprendizaje
 
@@ -29,6 +29,8 @@ Un programa diseñado para profundizar en el diseño y arquitectura de software 
 *   Diseñar software robusto utilizando **clases abstractas e interfaces**.
 *   Gestionar datos con **Dataclasses** y **persistencia de objetos**.
 *   Introducirte en los **patrones de diseño** más comunes.
+*   Elegir entre **composición y herencia**, y aprovechar el **polimorfismo**.
+*   Definir la representación y la igualdad de tus objetos, y usar **`__slots__`**, **enumeraciones** y **protocolos**.
 
 ## 📅 Temario y Estructura
 
@@ -51,6 +53,12 @@ El contenido está dividido en cuadernos (notebooks) progresivos:
 *   `13` - [Persistencia de objetos](13_persistencia_de_objetos.ipynb)
 *   `14` - [Dataclasses](14_dataclasses.ipynb)
 *   `15` - [Patrones de diseño](15_patrones_de_diseno.ipynb)
+*   `16` - [Representación e igualdad de objetos](16_representacion_e_igualdad_de_objetos.ipynb)
+*   `17` - [El atributo especial `__slots__`](17_slots.ipynb)
+*   `18` - [Composición frente a herencia](18_composicion_frente_a_herencia.ipynb)
+*   `19` - [Polimorfismo](19_polimorfismo.ipynb)
+*   `20` - [Enumeraciones](20_enumeraciones.ipynb)
+*   `21` - [Protocolos](21_protocolos.ipynb)
 
 ## 🛠️ Instalación y Uso
 
