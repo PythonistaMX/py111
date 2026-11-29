@@ -4,7 +4,7 @@
 
 > Estado: ✅ Curso Activo | Nivel: Intermedio
 
-Este repositorio contiene el material oficial del curso **Py111**, enfocado exclusivamente en el paradigma de Programación Orientada a Objetos (POO) con Python 3.12. Es la continuación directa del curso introductorio [Py101](https://github.com/PythonistaMX/py101).
+Este repositorio contiene el material oficial del curso **Py111**, enfocado exclusivamente en el paradigma de Programación Orientada a Objetos (POO) con Python 3.15. Es la continuación directa del curso introductorio [Py101](https://github.com/PythonistaMX/py101).
 
 ## 🗺️ Ruta de Aprendizaje
 
